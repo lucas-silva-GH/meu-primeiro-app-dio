@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MeuPrimeiroAppDio</string>
+    <string name="text_message">Essa é a minha primeira vez que faço um aplicativo com internacionalização.</string>
+</resources>

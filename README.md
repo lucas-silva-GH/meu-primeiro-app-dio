@@ -1,2 +1,2 @@
 # meu-primeiro-app-dio
-Projeto realizado como resposta de um desafio no bootcamp da DIO, de Android Studio - Cognizant
+Esse projeto tem o objetivo de realizar um desafio para os alunos do curso de Android na DIO

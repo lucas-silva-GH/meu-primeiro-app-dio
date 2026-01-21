@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">" MiPrimeroAppDio"</string>
+    <string name="text_message">Esta es mi primera vez haciendo una aplicación con internacionalización.</string>
+</resources>
